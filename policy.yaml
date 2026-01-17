@@ -1,0 +1,27 @@
+modes:
+  work:
+    default_action: allow
+    domains:
+
+      - domain: "youtube.com"
+        action: warn
+        content_rules:
+          - keywords: ["C", "C++", "programming", "backend", "git"]
+            action: allow
+
+      - domain: "instagram.com" 
+        action: warn
+
+  free:
+    default_action: allow
+    domains:
+      - domain: "tiktok.com"
+        action: warn
+
+      - domain: "work-site.com"
+        action: warn
+
+      - domain: "youtube.com"
+        action: allow
+        daily_limit: "1h"
+        limit_exceeded_action: warn
